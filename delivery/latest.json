@@ -1,0 +1,12 @@
+{
+  "version": "0.3.0",
+  "notes": "# Thumbora 0.3.0\n\n- Továbbfejlesztett gyors dizájnmotor. A cím, az epizódszám és a kisebb jelölések külön pozíciót és tipográfiát kapnak. A motor a képen felismert fontos területek köré tervezi az elrendezést.\n- Opcionális AI Creative mód. Az SDXL Inpainting a számítógépen fut, és a grafikai effekteket maszkolt rétegen készíti el. A feliratok pontosak és szerkeszthetők maradnak.\n- Három háttérkezelési mód. Az alapbeállítás az eredeti háttér megőrzése.\n- Vezetett modelltelepítés, hardverellenőrzés, folyamatjelzés és megszakítható generálás. A modell külön tölthető le, mérete 6,9 GB.\n- Az azonos hátterű sorozatok a következő epizódnál megtartják a kompozíciót és az AI-grafikát. Csak az epizódszám változik.",
+  "pub_date": "2026-12-03T11:54:35.167Z",
+  "size": 5615385,
+  "platforms": {
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN1dRcmxCeEp3dy9pd2FYQkF6ZEpta041b0NnaHU0ZHVDUDdwYTA2OFhuYkVJV0JFVFFiTXQzWldqYXJscjBJR0pSWHNSckhQN29jS3UzS2lXZDF1Z1d0eVdacy9qQkFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjk4ODc0CWZpbGU6VGh1bWJvcmFfMC4zLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy4wCmc2c01pcnZPZGNEb3pTbVNla3NsM1lQY3djTzlmWkxEUnhKdVpITG16Mko4YmZidnA1WURlYXhqQUk0QmI1REtwUTU0NGhsMlVkclJvbTNNS3phN0NBPT0K",
+      "url": "https://github.com/kornel0506/Thumbora-Releases/releases/download/v0.3.0/Thumbora_0.3.0_x64-setup.exe"
+    }
+  }
+}
