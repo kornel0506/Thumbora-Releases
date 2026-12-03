@@ -1,0 +1,12 @@
+{
+  "version": "0.4.0",
+  "notes": "# Thumbora 0.4.0\n\n- A jelölések mérete 24–60 px között állítható. A méret a kiválasztott tervre is alkalmazható, a többi felirat és a mentett AI-grafika megmarad.\n- Az Indexkép főcíme mező a képre írt feliratot adja meg. Üresen a játék neve kerül a főcím helyére.\n- Automatikus, oldalsó, széles, osztott és kompakt elrendezések. A grafikák formája, a főcím színei és a tipográfia a játék stílusához és a háttérhez igazodnak.\n- Az AI Creative a megtervezett kompozícióból kap szín- és formai vázlatot. A helyi modell nagyobb felbontásban részletezi a grafikát a szerkeszthető feliratok mögött.",
+  "pub_date": "2026-12-03T15:02:06.885Z",
+  "size": 5618575,
+  "platforms": {
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN1dRcmxCeEp3dzBZaEtPRnczVzZCMFBsUVRobmMyUDAyV0pSa1cvN3pxVTl1NGcyRDJ0RUo3QlRDRkVST2xFVjVuTjBhMXVVYnF6VUoyQTZlWkJYUXRTbDdkVGVwK2dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzEwMTI1CWZpbGU6VGh1bWJvcmFfMC40LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNC4wCk1iR1dyU1orVjVPMW5ESyt4QS9zNERQeHN3Z2x1M2cwWW1laWhDenpZTjhiMkY5M3ROK3RGNnFSSWtDSUZSWHovNDZQek1QSEh4S0VMeDAxd3pHNEF3PT0K",
+      "url": "https://github.com/kornel0506/Thumbora-Releases/releases/download/v0.4.0/Thumbora_0.4.0_x64-setup.exe"
+    }
+  }
+}
