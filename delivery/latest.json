@@ -1,0 +1,12 @@
+{
+  "version": "0.3.1",
+  "notes": "# Thumbora 0.3.1\n\n- Nagyobb 4K UHD, 60 FPS, HDR és RTX jelölések, közös sorba rendezve, szükség esetén két vagy három sorban. A DLSS 5 közvetlenül elérhető a jelölések között.\n- A cím, a téma és az epizódszám elhelyezése következetesebb vizuális sorrendet és közös igazítást kapott. A motor a képen felismert játékfeliratokat és a képernyőjelzéseket is figyelembe veszi.\n- Az AI Creative külön maszkolt, tónusban illesztett grafikai hátteret tervez a cím köré. A mód több játékstílusnál külön címbetűt használ, a védett objektumok és a maszkon kívüli képpontok megmaradnak.\n- Az elérhető frissítést a felső sávban erősebb borostyánszínű gomb jelzi.",
+  "pub_date": "2026-12-03T14:37:42.760Z",
+  "size": 5612549,
+  "platforms": {
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN1dRcmxCeEp3dy9oVDZzUXNTY0Q0VGhBN1Jjdi9QaW4yWXJNczE0MzlQdXV0UnluWjhTVFNuYlZNUG1PMUtOc1BqcEtydmUrb05PTSt2NHBidzdqdXVGNmw5MjJXdlFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzA4NjYxCWZpbGU6VGh1bWJvcmFfMC4zLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy4xCkgvWGhRYngza1NIL05uZWlZcXVZRTlUSmRhT3JPUHBWN0dEZGU5MFZLV25ac05TSTZwWVBWRXJDK2hybktlSjJ5Qm5KTDl5Qld1M2ZUVTBLNTlCZUFnPT0K",
+      "url": "https://github.com/kornel0506/Thumbora-Releases/releases/download/v0.3.1/Thumbora_0.3.1_x64-setup.exe"
+    }
+  }
+}
