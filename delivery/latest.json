@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "notes": "# Thumbora 0.2.0\n\n- Új, a kép fókuszához és részleteihez igazodó kompozíciós motor.\n- Külön tervezett cím, epizódszám és kiegészítő feliratok. Változatosabb elrendezések és tipográfiai hierarchia.\n- Új, nyílt licencű címbetűk és játékstílusok, térhatású, króm-, neon-, kő- és textúrázott betűfelületekkel.\n- A korábban elkészült dizájnok az eredeti renderelővel nyithatók meg és exportálhatók.",
+  "pub_date": "2026-12-03T09:46:09.985Z",
+  "size": 5500962,
+  "platforms": {
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN1dRcmxCeEp3d3hQODFRdkZjem1tK01LZTVEczBkQVhBUjFLdWw5RXp1SzFLUjEyK3FUd3p6MnhaTUlqT092QXV0QTBxYWxqR3gxWjF6a3g5bVNsTTdGZm12NVNUelFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjkwODExCWZpbGU6VGh1bWJvcmFfMC4yLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi4wCmZETFZ1ZDNoUVBjUnd6M1Q2Zjl4cjFJNjhPTytCKyszYXJkWVp3S1hBdmlXQit4UktiTHJ4TE5EUlRSSDZCZm5Ja1hzRmF3STROWWZqeHlEdmZ1L0F3PT0K",
+      "url": "https://github.com/kornel0506/Thumbora-Releases/releases/download/v0.2.0/Thumbora_0.2.0_x64-setup.exe"
+    }
+  }
+}
