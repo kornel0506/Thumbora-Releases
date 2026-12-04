@@ -1,0 +1,12 @@
+{
+  "version": "0.5.0",
+  "notes": "# Thumbora 0.5.0\n\n- A kísérleti **Full AI** módban a helyi Qwen Image Edit 2511 a teljes indexképet és a tipográfiát is megtervezi. A Gyors és az SDXL-alapú AI Creative mód továbbra is elérhető.\n- A Full AI modell és a Windows CUDA-futtató a Beállításokból tölthető le. A letöltés körülbelül 19 GB. Az elkészült modell internetkapcsolat és fizetős API nélkül fut.\n- A Full AI egy kompozíciót készít futásonként. A generálás néhány percet vehet igénybe, és a modell elírhat feliratokat. A felismert eredeti feliratokhoz és az engedélyezett fókuszvédelemhez a program forrásképpontokat illeszt vissza.\n- A **Játék nevének megjelenítése** automatikusan mentett kapcsoló. Kikapcsolva a megadott játék továbbra is meghatározhatja a dizájn stílusát. A meglévő mentések és sorozatok megőrzik a saját felirataikat.\n- A felület és a Windows-ikon grafit–türkiz arculatot kapott.",
+  "pub_date": "2026-12-04T08:50:42.686Z",
+  "size": 5711214,
+  "platforms": {
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN1dRcmxCeEp3dzlMSmxWQ1hObDN4Z01saVlSVGFwUDZSVTV1aDc5YkNwTHdEdndGMEZrcFFjTWhpeG1tbmljM25kMWM2ZEJodmh2V2F5emRoenBiVE1nSnFtZWpuNmc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzc0MjQwCWZpbGU6VGh1bWJvcmFfMC41LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4wCktwM3I1dGZUeG5kZjRPdWYvOHhPelZ0cVFNTGFmZjBlaDRlK25NNjZGQ3p1SzRDc095SjVnZFBBLzFTSmRRajlseVRvZTFOK3RGd1B6WVlCRC9QM0FnPT0K",
+      "url": "https://github.com/kornel0506/Thumbora-Releases/releases/download/v0.5.0/Thumbora_0.5.0_x64-setup.exe"
+    }
+  }
+}
