@@ -8,4 +8,4 @@ Az első telepítéshez töltsd le a `Thumbora_*_x64-setup.exe` fájlt a [legfri
 
 A fő funkciók fiók nélkül és offline is működnek. A képelemzéshez opcionálisan bekapcsolható az Ollama, ami külön modellletöltést igényel.
 
-Az online játékkereső hivatalos Steam- és kiadói grafikákat, valamint ellenőrzött licencű Commons-találatokat mutat. A YouTube-csatorna csatlakoztatásához olyan Thumbora-kiadás szükséges, amelyhez a fejlesztő beállította a Google OAuth-kapcsolatot. [Adatvédelmi tájékoztató](PRIVACY.md)
+Az online játékkereső hivatalos Steam- és kiadói grafikákat, valamint ellenőrzött licencű Commons-találatokat mutat. A YouTube-integráció fejlesztői teszteléséhez a 0.7.1-es vagy újabb Thumbora Beállítások oldalán importálható egy Google Desktop OAuth-konfiguráció. [Adatvédelmi tájékoztató](PRIVACY.md)
