@@ -1,0 +1,93 @@
+name: Publish signed Windows installer
+
+on:
+  push:
+    branches: ['publish/v0.7.0']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: thumbora-public-release
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.repository == 'kornel0506/Thumbora-Releases' && github.ref == 'refs/heads/publish/v0.7.0' && github.actor == 'kornel0506'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Validate staged release
+        working-directory: delivery
+        shell: bash
+        run: |
+          node --input-type=module <<'JS'
+          import { readFileSync, readdirSync } from 'node:fs'
+          import { createHash } from 'node:crypto'
+          const tag = 'v0.7.0'
+          if (process.env.GITHUB_REF_NAME !== 'publish/' + tag) throw new Error('Invalid release branch')
+          const version = tag.slice(1)
+          const installer = `Thumbora_${version}_x64-setup.exe`
+          const signature = installer + '.sig'
+          const expected = [installer, signature, 'latest.json', 'SHA256SUMS.txt', 'notes.md'].sort()
+          if (JSON.stringify(readdirSync('.').sort()) !== JSON.stringify(expected)) throw new Error('Unexpected public files')
+          const manifest = JSON.parse(readFileSync('latest.json', 'utf8'))
+          const platform = manifest.platforms?.['windows-x86_64-nsis']
+          const url = `https://github.com/${process.env.GITHUB_REPOSITORY}/releases/download/${tag}/${installer}`
+          const sig = readFileSync(signature, 'utf8').trim()
+          const trusted = Buffer.from(sig, 'base64').toString('utf8')
+          const versionField = new RegExp(`(?:^|\\t)version:${version.replaceAll('.', '\\.')}($|[\\t\\r\\n])`, 'm')
+          if (manifest.version !== version || platform?.url !== url || platform.signature !== sig || !versionField.test(trusted)) {
+            throw new Error('Updater manifest, package version and signature disagree')
+          }
+          const hashes = [installer, signature].map(path => createHash('sha256').update(readFileSync(path)).digest('hex') + '  ' + path)
+          if (!hashes[0].startsWith('e59be88457ac408e799d54139ae9a2747fff1b3246b86a619bdb25a8216ca01d  ') || !hashes[1].startsWith('b5e02f8c4454f120314ee054c0d9c72f1b8cb5b888d8d40d9d880df39c7de6be  ')) throw new Error('Unexpected artifact digest')
+          if (createHash('sha256').update(readFileSync('latest.json')).digest('hex') !== '40f392fe9bcd120c8b1980f25106770452e523f28d8cb47517a4408c403ec480') throw new Error('Unexpected manifest digest')
+          if (readFileSync('SHA256SUMS.txt', 'utf8').trim() !== hashes.join('\n')) throw new Error('Staged package checksum mismatch')
+          if (manifest.size !== readFileSync(installer).length || !readFileSync('notes.md', 'utf8').trim()) throw new Error('Size or release notes are missing')
+          JS
+      - name: Publish and retrieve verified assets
+        working-directory: delivery
+        shell: bash
+        run: |
+          set -euo pipefail
+          tag="${GITHUB_REF_NAME#publish/}"
+          version="${tag#v}"
+          installer="Thumbora_${version}_x64-setup.exe"
+          status=$(gh api --include "repos/$GITHUB_REPOSITORY/releases/latest" 2>/dev/null | sed -n '1s/^[^ ]* \([0-9][0-9][0-9]\).*/\1/p' || true)
+          if [[ "$status" == 200 ]]; then
+            latest=$(gh api "repos/$GITHUB_REPOSITORY/releases/latest" --jq .tag_name)
+            if [[ "$latest" == "$tag" ]]; then
+              echo "$tag is already the stable release."
+              exit 0
+            fi
+            if [[ "$(printf '%s\n%s\n' "$tag" "$latest" | sort -V | tail -n 1)" != "$tag" ]]; then
+              echo "The stable channel already has a newer release." >&2
+              exit 1
+            fi
+          elif [[ "$status" != 404 ]]; then
+            echo "Could not read the stable release (HTTP $status)." >&2
+            exit 1
+          fi
+          if draft=$(gh release view "$tag" --json isDraft --jq .isDraft 2>/dev/null); then
+            [[ "$draft" == true ]] || { echo "Refusing to overwrite an existing published release." >&2; exit 1; }
+          else
+            gh release create "$tag" --draft --target main --title "Thumbora $version" --notes-file notes.md
+          fi
+          gh release upload "$tag" "$installer" "$installer.sig" SHA256SUMS.txt --clobber
+          verify_dir=$(mktemp -d)
+          gh release download "$tag" --dir "$verify_dir" --pattern "$installer" --pattern "$installer.sig" --pattern SHA256SUMS.txt
+          for asset in "$installer" "$installer.sig" SHA256SUMS.txt; do cmp "$asset" "$verify_dir/$asset"; done
+          gh release upload "$tag" latest.json --clobber
+          gh release download "$tag" --dir "$verify_dir" --pattern latest.json
+          cmp latest.json "$verify_dir/latest.json"
+          gh release edit "$tag" --draft=false --latest --notes-file notes.md
+          gh release view "$tag" --json url,isDraft,tagName

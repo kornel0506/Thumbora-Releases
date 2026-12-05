@@ -1,0 +1,12 @@
+{
+  "version": "0.7.0",
+  "notes": "## Játékborítók és kiadói grafikák\n\n- A kereső támogatja a gyakori rövidítéseket, az eltérő számozást és a kiadási év szerinti megkülönböztetést. Mindig a kiválasztott játékhoz keresi a grafikákat.\n- Elsőként hivatalos Steam- és kiadói grafikák jelennek meg. A galéria jelzi a képtípust, forrást, képarányt és tényleges felbontást, valamint szűri a hasonló képeket.\n- Egy kattintással importálható az eredeti kép. A galéria külön jelzi, ha a játékhoz nincs megfelelő találat.\n\n## YouTube-integráció\n\n- A Windows-alkalmazásban előkészítettük a YouTube-csatorna csatlakoztatását és az indexképcserét. A videó kiválasztása után külön képernyőn hasonlítható össze a régi és az új indexkép.\n- A YouTube-funkció fejlesztői Google OAuth-regisztrációval épített kiadásban használható. A 0.7.0 kiadás a hiányzó konfigurációt jelzi a Beállításokban.",
+  "pub_date": "2026-12-05T14:14:32.909Z",
+  "size": 6134546,
+  "platforms": {
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN1dRcmxCeEp3dy82YTEwOWN1dC8rd3JjbnNhOWdMYVVMUUxmdXlHZUhzMDIvTW5OTUJUU2tXbjkzQXJIVkFaaVJSU1MrOFNkR3ZhQkd1Unl0eHROS0JZaGRMOC93WkFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDgwMDcxCWZpbGU6VGh1bWJvcmFfMC43LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4wClJWVUxnM3hFcjhpWVhoUG5ValNxRGxBNmkySC8ycFBNZWpHbCtXSHorZ1Mra1BoWXN3SUdNRHBLSytKb3Jlb3I2ZDZ4aGlVdC9UeTBBR1JTQUlvT0FnPT0K",
+      "url": "https://github.com/kornel0506/Thumbora-Releases/releases/download/v0.7.0/Thumbora_0.7.0_x64-setup.exe"
+    }
+  }
+}
