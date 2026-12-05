@@ -1,0 +1,2 @@
+73082d0ee9f761f41c8de73badda2b5b302d19fff9c2b2d850651a2dfec4c464  Thumbora_0.6.0_x64-setup.exe
+9889748afc7876054ba3d0114ff4c382d7e4b24028c03dfc2df6ef2028e4b2c0  Thumbora_0.6.0_x64-setup.exe.sig

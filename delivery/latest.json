@@ -1,0 +1,12 @@
+{
+  "version": "0.6.0",
+  "notes": "# Thumbora 0.6.0\n\n- A jelölések egyedi sarkai működnek. A motor kisebb, többsoros elrendezést keres, ha a kért terület szűk. Foglalt sarok esetén megőrzi a jelöléseket és jelzi az eltérő elhelyezést.\n- Az epizódszám bal alul kap hangsúlyos helyet és állítható méretet. A technikai jelölések alaphelye jobb felül van. A meglévő terv igazításához nem kell újra futtatni az SDXL-t.\n- A játékkereső a Wikidatát, a Wikimedia Commonst és az Openverse-t használja. A galéria a fekvő Full HD anyagokat részesíti előnyben. Az eredeti kép kiválasztáskor töltődik le, forrásával együtt a gépen marad.\n- Az AI Creative csak akkor illeszti be az SDXL-réteget, ha az javítja a mért vizuális tulajdonságokat. A Full AI és a modellfuttató kikerült. A már lementett képek megnyithatók, a Thumbora régi Qwen-modellmappája külön törölhető.\n- A könyvtárban egyedi és tömeges törlés, kijelölés, kedvencek megőrzése és tárhelyösszesítés érhető el. Alapértelmezetten a kézzel mentett vagy kedvencnek jelölt tervek maradnak meg.",
+  "pub_date": "2026-12-05T13:33:31.333Z",
+  "size": 5717710,
+  "platforms": {
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN1dRcmxCeEp3dzQ5dlFSamJLWHVPRlR5VElsSHNMUXBvbzY1VGhGY2dnTWNhRnhYN3p5UWpYWnYyS29aUDhrZVpiVTRwMWhuZzZsSjZwTVJhV1IzMmFuelhUODU5RkFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDc3NjEwCWZpbGU6VGh1bWJvcmFfMC42LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi4wCkoxeGJIWmRJWEpEL3QxWVl3ZFNid1psTHhqNWZFT0J1NXpYSW40YnhNUENRY1I2MUtVbWVzVVpaTkFzMFZlby9jaVQrYVBmVkNTbUYxQnQ2NU9HckJBPT0K",
+      "url": "https://github.com/kornel0506/Thumbora-Releases/releases/download/v0.6.0/Thumbora_0.6.0_x64-setup.exe"
+    }
+  }
+}
