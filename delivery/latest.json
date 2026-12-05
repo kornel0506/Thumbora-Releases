@@ -1,0 +1,12 @@
+{
+  "version": "0.7.1",
+  "notes": "## Helyi YouTube-beállítás\n\n- A telepített Thumbora Beállítások oldalán importálható a Google Desktop OAuth JSON. A kliensadatok a Windows Hitelesítőadat-kezelőbe kerülnek.\n- A csatlakozás a YouTube olvasási és feltöltési jogosultságát kéri. A csatorna és a videók lekérése után az indexképcsere külön jóváhagyással indítható.\n- A telepítő a fejlesztő teszteléséhez helyben adható OAuth-konfigurációt használ.",
+  "pub_date": "2026-12-05T16:19:19.035Z",
+  "size": 6155800,
+  "platforms": {
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN1dRcmxCeEp3dzdlSFhBRmFJLzBPbVlkYlVjaDhudXZLZG5sTXpiYkpTUDF3aHBES0p0WDZKejlsTkUwcG9JUG55OExSbkk4MHF3OGd4NnB2Yi84aHhPVGlVN1BheHdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDg3NTU3CWZpbGU6VGh1bWJvcmFfMC43LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4xCjVFK0p0VzZ1Vk1LWjFGRHdoNUFqbTBzQ3dPY2E4L0d6RmlzaHNYUkF2a1o5bFJJMnRqU2lwbWJTL2JORUh4c2ZZejZZWEh6K2RTSjViN2l4T1JzdkJRPT0K",
+      "url": "https://github.com/kornel0506/Thumbora-Releases/releases/download/v0.7.1/Thumbora_0.7.1_x64-setup.exe"
+    }
+  }
+}
